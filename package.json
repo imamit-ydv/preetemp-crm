@@ -1,0 +1,12 @@
+{
+  "name": "preetemp-crm-erp-backend",
+  "version": "1.0.0",
+  "description": "Zero-dependency multi-user Node.js backend for Preetemp CRM & ERP with central JSON persistence, HMAC auth, RBAC enforcement, and live portal webhooks.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
